@@ -1,0 +1,26 @@
+{
+  "project": "KEENATWORLD + BRB + FIRE P2P - REAL PoW 8888",
+  "owner": "Golden diamond 9",
+  "version": "REAL-8888-KEENATWORLD-FINAL",
+  "powDifficulty": "8888",
+  "island": {
+    "name": "Keenatworld Island",
+    "features": ["Jirage sama - Airplanes in sky", "Jiragen ruwa - Boats on water", "Island", "BRB inside aircraft/ship doing business"],
+    "airplanes": 3,
+    "boats": 4,
+    "islandSize": "Center Wide"
+  },
+  "fireP2P": {
+    "real": true,
+    "instantSettlement": true,
+    "currencies": ["NGN", "USD", "BRB", "UGAS", "KWT"],
+    "howItWorks": "Lokacin da wani ya tura kudi - Escrow - Real PoW 8888 mining 5-15 sec - Instant settlement atake - Kowa kudinsa zai je masa - BRB seller wants NGN or USD - Convert BRB->USD->NGN - Recipient gets NGN instantly - Fee 1% to owner",
+    "example": "Aliyu sends 100 BRB to BRB Seller who wants NGN - 100 BRB = 124 USD = 198400 NGN - Seller gets 196416 NGN instantly (after 1% fee) - Atake - Real",
+    "rates": {
+      "USD_TO_NGN": 1600,
+      "BRB_TO_USD": 1.24,
+      "UGAS_TO_USD": 0.87,
+      "KWT_TO_USD": 1.50
+    }
+  }
+}
